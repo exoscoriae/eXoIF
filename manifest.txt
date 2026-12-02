@@ -1,0 +1,4 @@
+; eXoIF update manifest
+; Format: VERSION|URL|SHA256|Description - oldest first, no spaces around the bars
+; EXAMPLE
+;20261215|https://github.com/exoscoriae/eXoIF/releases/download/20261215/updateIF_20261215.zip|<sha256>|Example description
