@@ -1,0 +1,4 @@
+; Speleogenesis update manifest
+; Format: VERSION|URL|SHA256|Description - oldest first, no spaces around the bars
+; EXAMPLE
+;20261215|https://github.com/exoscoriae/eXoIF/releases/download/speleo_20261215/updateifs_20261215.zip|<sha256>|Example description
